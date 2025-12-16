@@ -1,0 +1,5 @@
+{
+  "name": "AI Weekly",
+  "description": "A minimalist, high-signal AI newsletter aggregator featuring a Bento Grid layout, smart AI summaries, and a curated database of papers, products, and insights.",
+  "requestFramePermissions": []
+}
